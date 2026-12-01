@@ -142,6 +142,8 @@ public sealed class LocalizationService : ILocalizer
             return "hi";
         if (ui.StartsWith("ru", StringComparison.OrdinalIgnoreCase))
             return "ru";
+        if (ui.StartsWith("uk", StringComparison.OrdinalIgnoreCase))
+            return "uk";
         // "ar" and every region ("ar-SA", "ar-EG", …), but not other codes starting with "ar".
         if (ui.Equals("ar", StringComparison.OrdinalIgnoreCase) || ui.StartsWith("ar-", StringComparison.OrdinalIgnoreCase))
             return "ar";
